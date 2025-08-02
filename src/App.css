@@ -14,7 +14,7 @@
 }
 
 .players{
-  width: 80vw;
+  width: 90vw;
   height: 80vh;
   display: flex;
   flex-direction: row;
@@ -30,14 +30,29 @@
   align-items: center;
 }
 
-#edit{
-  color: #e2a219;
-  font-size: 24px;
+#edit, #reset{
+  background-color: #d59b1f;
+  color: #382a17;
+  font-size: 18px;
   cursor: pointer;
+  border-radius: 20px;
+  padding: 12px;
 
   position: absolute;
   top: 100px;
   right: 100px;
+}
+
+#reset{
+  right: 200px !important;
+  background-color: #cb4d1b !important;
+}
+
+#edit:hover {
+  background-color: #d59b1fcc !important;
+}
+#reset:hover {
+  background-color: #cb4d1bcc !important;
 }
 
 .edit {
@@ -64,7 +79,13 @@
   border-radius: 20px;
 }
 
-.edit button{
+.edit-buttons{
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.edit-buttons button{
   background-color: #e8deca;
   color: #382a17;
   font-size: 24px;
@@ -72,6 +93,28 @@
   border-radius: 20px;
 }
 
-.edit button:hover{
+.edit-buttons button:hover{
   background-color: #e2a219;
+}
+
+#close{
+  background-color: #cb4d1b;
+  color: #fff;
+  font-size: 24px;
+  padding: 20px;
+  border-radius: 20px;
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0px;
+
+  align-self: flex-end;
+  margin-right: 20vw;
+}
+
+#close:hover{
+  background-color: #9f3c15;
 }

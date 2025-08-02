@@ -1,16 +1,13 @@
-import { useState } from 'react'
 import "./counter.css"
 
-export default function Counter({ name }, initialValue = 0) {
-    const [count, setCount] = useState(initialValue);
-
+export default function Counter({ name, count, onCountChange }) {
     const increment = () => {
-        setCount(count + 1);
+        onCountChange(name, count + 1);
     }
 
     const decrement = () => {
         if (count > 0) {
-            setCount(count - 1);
+            onCountChange(name, count - 1);
         }
     }
 
